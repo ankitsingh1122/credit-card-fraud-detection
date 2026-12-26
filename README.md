@@ -10,10 +10,18 @@ End-to-end preprocessing and classification pipeline designed to detect fraudule
 ## Tech Stack
 Python | Scikit-learn | Pandas | NumPy | Jupyter Notebook
 
-## Planned Project Structure
-- notebooks/ — Data preprocessing, PCA & classification pipeline
-- src/ — Reusable preprocessing and evaluation utilities
-- requirements.txt
+## Project Structure
+- `train_pipeline.py` — End-to-end preprocessing, PCA, training, and evaluation pipeline
+- `evaluate.py` — Reusable evaluation metrics and F1 threshold tuning utilities
+- `requirements.txt` — Python package dependencies
 
 ## Setup
-Install dependencies from requirements.txt and open the pipeline notebook in Jupyter.
+Install dependencies from `requirements.txt` and run the pipeline:
+```bash
+pip install -r requirements.txt
+python train_pipeline.py --model logreg
+```
+To use a real dataset with Random Forest:
+```bash
+python train_pipeline.py --data creditcard.csv --model rf
+```
